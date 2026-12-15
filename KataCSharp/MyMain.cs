@@ -1,5 +1,6 @@
 ﻿using KataCSharp.AdventOfCode;
 using KataCSharp.Algorithms.Sorting;
+using KataCSharp.ConcurrencyInCSharp.Chapter1;
 using KataCSharp.CSharpImplementations;
 using KataCSharp.DynamicProgramming;
 using KataCSharp.LeetCode.B;
@@ -136,7 +137,8 @@ namespace KataCSharp.Recursion
 			//var f = new TaskAndValueTask();
 			//var f = new FunWithParallel();
 			//var f = new AsyncLocalFunctions();
-			var f = new FunWithParallelProcessing();
+			//var f = new FunWithParallelProcessing();
+			var f = new FunWithProgress();
 
 
 
